@@ -1,0 +1,38 @@
+{
+  "name": "walletconnect-mcp-server",
+  "version": "1.0.0",
+  "description": "WalletConnect (Reown) MCP server for Cursor: wc_init, wc_connect, sign, send transaction, switch chain.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "walletconnect-mcp": "./dist/index.js"
+  },
+  "files": ["dist"],
+  "prepublishOnly": "npm run build",
+  "repository": { "type": "git", "url": "https://github.com/DimaKush/walletConnectPlugin" },
+  "keywords": ["walletconnect", "mcp", "cursor", "reown", "ethereum"],
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "demo": "node scripts/demo.mjs",
+    "demo2": "node scripts/demo2.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "@walletconnect/sign-client": "^2.23.6",
+    "@walletconnect/utils": "^2.23.6",
+    "qrcode": "^1.5.4",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/qrcode": "^1.5.6",
+    "@walletconnect/types": "^2.23.6",
+    "typescript": "^5.3.0"
+  }
+}

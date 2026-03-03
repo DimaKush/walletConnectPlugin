@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build output
+mcp-server/dist/
+demo/
+*.tsbuildinfo
+*.vsix
+.cursor-plugin/*.vsix
+
+# Secrets and env
+.env
+.env.*
+!.env.example
+
+# IDE / workspace (local only)
+.cursor/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Caches
+.vite/
+.turbo/
+coverage/
+
+# Local docs (not published)
+docs/
+
+# Local MCP cache / state
+.mcps/
+mcps/
+
+# Scripts
+scripts/
+

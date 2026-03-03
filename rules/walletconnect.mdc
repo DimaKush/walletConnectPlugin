@@ -1,0 +1,15 @@
+---
+description: WalletConnect (Reown AppKit) best practices and consistent code style in Cursor.
+alwaysApply: false
+globs: ["**/*.{ts,tsx,js,jsx}"]
+---
+
+# WalletConnect / Reown AppKit rules
+
+- Use a **projectId** from [Reown Dashboard](https://dashboard.reown.com) for any WalletConnect/AppKit setup; never hardcode a placeholder in production.
+- Prefer **Reown AppKit** with wagmi or ethers for React apps; use official packages (`@reown/appkit`, `@walletconnect/sign-client` as needed).
+- When wiring chains, use **EIP155** chain IDs (e.g. `eip155:1`, `eip155:137`) in WalletConnect namespaces; use decimal chain IDs only where the API requires it (e.g. `wallet_switchEthereumChain` params).
+- **Error handling**: Handle user rejection explicitly; do not assume approval. For signing and transactions, show clear feedback and optional retry.
+- **Value and gas**: Use hex strings for `value` and `gas`/`gasLimit` in JSON-RPC (e.g. `0x0`, `0x5208`); document units (wei) in comments or types.
+- **Session**: Establish session before calling sign or send; after disconnect, require a new connection flow before further requests.
+- **Security**: Do not log or expose private keys or full session keys; treat connection URIs as short-lived secrets. Session topic and account list are sensitive—avoid logging in production. Use only session-owned addresses for sign/send.

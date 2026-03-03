@@ -1,0 +1,18 @@
+{
+  "name": "walletconnect",
+  "displayName": "WalletConnect",
+  "version": "1.0.0",
+  "description": "WalletConnect (Reown AppKit) integration: MCP server and skills for wallet connection, signing, and transaction flows in Cursor.",
+  "author": {
+    "name": "DimaKush"
+  },
+  "homepage": "https://github.com/DimaKush/walletConnectPlugin",
+  "repository": "https://github.com/DimaKush/walletConnectPlugin",
+  "license": "MIT",
+  "logo": "assets/avatar.png",
+  "keywords": ["walletconnect", "reown", "appkit", "web3", "wallet", "ethereum", "mcp"],
+  "category": "developer-tools",
+  "tags": ["payments", "web3", "blockchain", "wallet"],
+  "skills": "./skills/",
+  "rules": "./rules/"
+}

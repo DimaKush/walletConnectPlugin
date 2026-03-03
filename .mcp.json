@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "walletconnect": {
+      "command": "npx",
+      "args": ["-y", "walletconnect-mcp-server"]
+    }
+  }
+}
